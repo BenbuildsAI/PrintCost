@@ -1,0 +1,5 @@
+PrintCost.command linguist-language=Shell
+install.command linguist-language=Shell
+print_cost.py linguist-language=Python
+install.py linguist-language=Python
+test_print_cost.py linguist-language=Python
